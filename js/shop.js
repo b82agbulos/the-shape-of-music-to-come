@@ -687,7 +687,12 @@
         });
       };
       img.addEventListener("error", next);
-      img.addEventListener("load", function () { img.classList.add("loaded"); });   // fades in over the plain sleeve
+      img.addEventListener("load", function () {             // fades in over the plain sleeve
+        // a box set or other cover that isn't square is shown whole inside the sleeve, not cropped
+        var r = img.naturalWidth / (img.naturalHeight || 1);
+        img.classList.toggle("whole", r < 0.85 || r > 1.18);
+        img.classList.add("loaded");
+      });
       sleeve.appendChild(img);
       if (coverWatch) { sleeve._startCover = next; coverWatch.observe(sleeve); }
       else next();
