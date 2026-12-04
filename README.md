@@ -155,6 +155,9 @@ address**, and paste it as `cover: "https://f4.bcbits.com/img/....jpg"`.
 Order of preference: `cover:` on the line → Spotify → your saved `Artist - Album` image → the Melodic Mosaic
 cover → Genius (see below) → Wikipedia → Cover Art Archive → Apple Music → a plain labelled sleeve.
 
+Covers fill the square sleeve. One that clearly isn't square (a tall box set, a wide CD booklet) is shown whole
+inside the sleeve instead of being cropped.
+
 ### Covers from Genius (`genius-covers.ps1`)
 
 Genius only answers with your own private key, so this runs on your computer, not on the site. It looks up
@@ -273,7 +276,7 @@ Names are shown exactly as Last.fm has them (the Melodic Mosaic version title-ca
 4. It'll be at `https://b82agbulos.github.io/the-shape-of-music-to-come/`.
 
 **Phones showing an old look after an update?** Browsers keep old copies of `css/shop.css` and the `js/`
-files. `index.html` and `room.html` load them as `shop.css?v=20261006g` etc.; whenever a new `css/` or `js/`
+files. `index.html` and `room.html` load them as `shop.css?v=20261204a` etc.; whenever a new `css/` or `js/`
 file goes up, change that `v=` value in both pages (any new text works) and every browser fetches the new one.
 The album files are loaded with the same `v=`, so changing it also makes everyone get fresh album files right away
 (without a change they catch up on their own within about 10 minutes).
