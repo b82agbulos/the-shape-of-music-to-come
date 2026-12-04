@@ -47,7 +47,7 @@ shelf([
   { artist: "Nirvana", album: "Nevermind", released: "1991", spotify: "https://open.spotify.com/album/2tqNAmW9Q61osYJM7xdutO" },
   { artist: "Pearl Jam", album: "Ten", released: "1991", spotify: "https://open.spotify.com/album/39BXqF0ttK6P3Jx3BGjMP6", pick: true },
   { artist: "Pearl Jam", album: "Vitalogy", released: "1994", spotify: "https://open.spotify.com/album/5pd9B3KQWKshHw4lnsSLNy" },
-  { artist: "Pearl Jam", album: "Vs.", released: "1993", spotify: "https://open.spotify.com/album/2m4JZQPguyIhuleZAs3xmJ" },
+  { artist: "Pearl Jam", album: "Vs.", released: "1993", spotify: "https://open.spotify.com/album/2m4JZQPguyIhuleZAs3xmJ", link: "https://drive.google.com/drive/folders/1hUE6CFnqQI0CY3G3DrhkXbEHmdGrD6d4?usp=drive_link", cover: "https://images.genius.com/cdffe8c36d4901351fec55c190ff258e.1000x1000x1.jpg" },
   { artist: "Screaming Trees", album: "Dust", released: "1996", spotify: "https://open.spotify.com/album/0YW9Qke0AfzNVISsPQ7KoF" },
   { artist: "Soundgarden", album: "Badmotorfinger", released: "1991", spotify: "https://open.spotify.com/album/6AA5g730FNzwKI08H7rxBk" },
   { artist: "Soundgarden", album: "Superunknown", released: "1994", spotify: "https://open.spotify.com/album/4SPc25NzdqOQt2IX4JDLUv" },

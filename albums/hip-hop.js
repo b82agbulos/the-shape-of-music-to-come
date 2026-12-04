@@ -137,7 +137,7 @@ shelf([
   { artist: "Scarface", album: "The Fix", released: "2002", spotify: "https://open.spotify.com/album/08QH6uS4BzYcPqeAbpcnhg" },
   { artist: "Slick Rick", album: "The Great Adventures of Slick Rick", released: "1988", spotify: "https://open.spotify.com/album/71mmTJdWvpkzQNmVfFbRdN" },
   { artist: "Snoop Doggy Dogg", album: "Doggystyle", released: "1993", spotify: "https://open.spotify.com/album/7f9KDGqY7X2VLBM5aA66KM" },
-  { artist: "Swamp Thing", album: "Creature Feature", released: "2012", spotify: "" },
+  { artist: "Swamp Thing", album: "Creature Feature", released: "2012", spotify: "", link: "https://drive.google.com/drive/folders/1pefCapy9O1MYG0vsVoecydrzBthjc0OC?usp=drive_link", cover: "https://images.genius.com/4b9a9d9106972e4bf457482647a70c42.690x690x1.jpg" },
   { artist: "The D.O.C.", album: "No One Can Do It Better", released: "1989", spotify: "https://open.spotify.com/album/3wAMdnbT6F7EM1c4mVe6zD" },
   { artist: "The Notorious B.I.G.", album: "Life After Death", released: "1997", spotify: "https://open.spotify.com/album/7dRdaGSxgcBdJnrOviQRuB" },
   { artist: "The Notorious B.I.G.", album: "Ready to Die", released: "1994", spotify: "https://open.spotify.com/album/2HTbQ0RHwukKVXAlTmCZP2" },

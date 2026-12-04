@@ -69,6 +69,7 @@ shelf([
   { artist: "Quasimoto", album: "The Unseen", released: "2000", spotify: "https://open.spotify.com/album/03K0iYeTVKHyTf0kEBoloy" },
   { artist: "RJD2", album: "Deadringer", released: "2002", spotify: "https://open.spotify.com/album/1w4axtB9b76kdrTDhI5CBB" },
   { artist: "Shabazz Palaces", album: "Black Up", released: "2011", spotify: "https://open.spotify.com/album/7BivjtZDPMhWSyCPCt7rau" },
+  { artist: "Sideshow", album: "Tigray Funk", released: "2026", spotify: "" },
   { artist: "Tierra Whack", album: "Whack World", released: "2018", spotify: "https://open.spotify.com/album/6KIJuSluoZ4NYWAdOI0NRl" },
 
   { artist: "", album: "", released: "", spotify: "" },

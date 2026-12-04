@@ -62,7 +62,7 @@ shelf([
   { artist: "Nine Inch Nails", album: "The Fragile", released: "1999", spotify: "" },
   { artist: "Nitzer Ebb", album: "Belief", released: "1989", spotify: "" },
   { artist: "Nitzer Ebb", album: "That Total Age", released: "1987", spotify: "https://open.spotify.com/album/73t8cKrie06UIq26e9WsD3" },
-  { artist: "NON", album: "God & Beast", released: "1997", spotify: "" },
+  { artist: "NON", album: "God & Beast", released: "1997", spotify: "", link: "https://drive.google.com/drive/folders/1moztUGduzZm5lF00ksINZf-Ph9biu5LW?usp=drive_link", cover: "https://images.genius.com/e1e97870af0307dee1d619dcffa0deec.589x589x1.jpg" },
   { artist: "Nurse with Wound", album: "Homotopy to Marie", released: "1982", spotify: "" },
   { artist: "Pulse Legion", album: "One Thing", released: "1999", spotify: "" },
   { artist: "Rammstein", album: "Völkerball", released: "2006", spotify: "", type: "Live" },
