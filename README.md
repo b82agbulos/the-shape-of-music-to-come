@@ -262,6 +262,8 @@ The bar in the bottom-right of every page reads your latest Last.fm scrobble (us
 same API key as Melodic Mosaic, both set in `js/shop-map.js`). It checks every 30 seconds while the tab is visible,
 shows "Currently Playing" with a spinning record when you're listening, and "Last Played · 12 min ago" when you're not.
 Clicking it opens the track on Last.fm; × tucks it into a small record in the corner.
+If Last.fm sends no track, the bar says "Turntable's quiet right now"; hover over it to see Last.fm's own reason
+(for example a privacy setting hiding recent listening, or a key it no longer accepts).
 
 Names are shown exactly as Last.fm has them (the Melodic Mosaic version title-cased them, which turned
 "AC/DC" into "Ac/dc" and "OK Computer" into "Ok Computer").
@@ -276,7 +278,7 @@ Names are shown exactly as Last.fm has them (the Melodic Mosaic version title-ca
 4. It'll be at `https://b82agbulos.github.io/the-shape-of-music-to-come/`.
 
 **Phones showing an old look after an update?** Browsers keep old copies of `css/shop.css` and the `js/`
-files. `index.html` and `room.html` load them as `shop.css?v=20261204a` etc.; whenever a new `css/` or `js/`
+files. `index.html` and `room.html` load them as `shop.css?v=20261220a` etc.; whenever a new `css/` or `js/`
 file goes up, change that `v=` value in both pages (any new text works) and every browser fetches the new one.
 The album files are loaded with the same `v=`, so changing it also makes everyone get fresh album files right away
 (without a change they catch up on their own within about 10 minutes).
