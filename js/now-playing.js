@@ -70,8 +70,26 @@
     return src.indexOf(PLACEHOLDER) > -1 ? "" : src;
   }
 
+  var profile = "https://www.last.fm/user/" + encodeURIComponent(cfg.user);
+  var hasTrack = false;
+
+  function show() { if (bar.hidden) { bar.hidden = false; setCollapsed(startCollapsed); } }
+
+  // Shown when Last.fm sends no track: the bar still appears, and hovering it gives Last.fm's own reason
+  function quiet(reason) {
+    bar.classList.remove("live");
+    label.textContent = "Currently Playing";
+    track.textContent = "Turntable's quiet right now";
+    sub.textContent = "Nothing coming through from Last.fm";
+    link.href = profile;
+    link.title = "Last.fm: " + (reason || "no reply");
+    img.hidden = true; blank.hidden = false;
+    show();
+  }
+
   var lastKey = "";
   function render(t) {
+    hasTrack = true;
     var isLive = !!(t["@attr"] && t["@attr"].nowplaying === "true");
     var name = t.name || "";
     var artist = (t.artist && (t.artist["#text"] || t.artist.name)) || "";
@@ -82,7 +100,7 @@
     label.textContent = isLive ? "Currently Playing" : "Last Played · " + (t.date ? ago(t.date.uts) : "");
     track.textContent = name;
     sub.textContent = [artist, album].filter(Boolean).join(" · ");
-    link.href = t.url || ("https://www.last.fm/user/" + encodeURIComponent(cfg.user));
+    link.href = t.url || profile;
     link.title = "Open on Last.fm";
     if (src) { if (img.getAttribute("src") !== src) img.src = src; img.hidden = false; blank.hidden = true; }
     else { img.hidden = true; blank.hidden = false; }
@@ -90,7 +108,7 @@
     var key = [isLive, name, artist].join("|");
     if (key !== lastKey) { live.textContent = (isLive ? "Now playing: " : "Last played: ") + name + " by " + artist; lastKey = key; }
 
-    if (bar.hidden) { bar.hidden = false; setCollapsed(startCollapsed); }
+    show();
   }
 
   var timer = null;
@@ -98,15 +116,22 @@
     clearTimeout(timer);
     if (document.hidden) return;                // resume on visibilitychange
     fetch(API, { cache: "no-store" })
-      .then(function (r) { if (!r.ok) throw new Error("HTTP " + r.status); return r.json(); })
+      .then(function (r) {
+        // Last.fm explains a refusal in the reply itself, e.g. {"error":17,"message":"..."}
+        return r.json().catch(function () { return {}; }).then(function (data) {
+          if (!r.ok || (data && data.error)) throw new Error((data && data.message) || ("HTTP " + r.status));
+          return data;
+        });
+      })
       .then(function (data) {
         var list = data && data.recenttracks && data.recenttracks.track;
         var t = [].concat(list || [])[0];
-        if (t) render(t);
+        if (t) render(t); else if (!hasTrack) quiet("no plays on this account yet");
       })
       .catch(function (err) {
-        console.warn("Currently Playing: " + err.message);
-        if (!bar.hidden) label.textContent = "Turntable's quiet right now";
+        var why = err && err.message === "Failed to fetch" ? "couldn't reach Last.fm (blocked or offline)" : (err && err.message);
+        console.warn("Currently Playing: " + why);
+        if (!hasTrack) quiet(why);                 // once a track has shown, keep it through a hiccup
       })
       .then(function () { timer = setTimeout(tick, every); });
   }
