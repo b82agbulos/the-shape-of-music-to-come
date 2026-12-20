@@ -27,8 +27,8 @@
 
 shelf([
 
-  { artist: "Mike Harding", album: "BBC Sound Effects No. 13 - Death & Horror", released: "1977", spotify: "", pick: true },
-  { artist: "Mike Harding", album: "Even More Death And Horror", released: "1982", spotify: "", pick: true },
+  { artist: "Mike Harding", album: "BBC Sound Effects No. 13 - Death & Horror", released: "1977", spotify: "", cover: "https://i.discogs.com/kYHFVJjj6sjD73CU-JeyyuD6WoQ1F9YDycPkMXZd-AI/rs:fit/g:sm/q:90/h:600/w:594/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwOTE3/NjUtMTI5OTE1OTE4/Mi5qcGVn.jpeg", pick: true },
+  { artist: "Mike Harding", album: "Even More Death And Horror", released: "1982", spotify: "", cover: "https://i.discogs.com/NEklgzcjQ6XyzBVwpUVg2OOrs20ELiAHxjXvYQ2GepQ/rs:fit/g:sm/q:90/h:550/w:549/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0ODY3/NTQtMTI4ODg5MDEx/Ny5qcGVn.jpeg", pick: true },
 
   { artist: "", album: "", released: "", spotify: "" },
 
