@@ -52,9 +52,9 @@ shelf([
   { artist: "Sudan Archives", album: "Natural Brown Prom Queen", released: "2022", spotify: "" },
   { artist: "SZA", album: "Ctrl", released: "2017", spotify: "https://open.spotify.com/album/76290XdXVF9rPzGdNRWdCh" },
   { artist: "SZA", album: "SOS", released: "2022", spotify: "" },
-  { artist: "The Weeknd", album: "House of Balloons", released: "2011", spotify: "" },
+  { artist: "The Weeknd", album: "House of Balloons", released: "2011", spotify: "", cover: "https://images.genius.com/da5c113dd66b79605b1a74911dbb4576.1000x1000x1.png" },
   { artist: "Thundercat", album: "Apocalypse", released: "2013", spotify: "" },
-  { artist: "Yaya Bey", album: "Remember Your North Star", released: "2022", spotify: "" },
+  { artist: "Yaya Bey", album: "Remember Your North Star", released: "2022", spotify: "", cover: "https://images.genius.com/13338a950d54ca12cb345b362babbd21.999x999x1.jpg" },
 
   { artist: "", album: "", released: "", spotify: "" },
 
