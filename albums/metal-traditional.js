@@ -31,7 +31,7 @@ shelf([
   { artist: "Angel Witch", album: "Angel Witch", released: "1980", spotify: "" },
   { artist: "Apocalyptica", album: "Apocalyptica", released: "2005", spotify: "" },
   { artist: "Black Sabbath", album: "Black Sabbath", released: "1970", spotify: "https://open.spotify.com/album/4ZLy3U2q17Yjw7jkjXPJQj", pick: true },
-  { artist: "Black Sabbath", album: "Heaven and Hell", released: "1980", spotify: "https://open.spotify.com/album/1VnWZ0BoPTo2El3Zqr6I8R" },
+  { artist: "Black Sabbath", album: "Heaven and Hell", released: "1980", spotify: "https://open.spotify.com/album/1VnWZ0BoPTo2El3Zqr6I8R", link: "https://drive.google.com/drive/folders/1JLd4tx-hxmLYdztLKqjcc2v-HJzem5Oi?usp=drive_link", cover: "https://images.genius.com/624a7d7037e7fce0529792c20311908a.1000x1000x1.png" },
   { artist: "Black Sabbath", album: "Master of Reality", released: "1971", spotify: "https://open.spotify.com/album/7pGb2cOGVz6vLyaZaKOQ7D" },
   { artist: "Black Sabbath", album: "Paranoid", released: "1970", spotify: "https://open.spotify.com/album/6r7LZXAVueS5DqdrvXJJK7" },
   { artist: "Black Sabbath", album: "Sabotage", released: "1975", spotify: "" },
@@ -41,7 +41,7 @@ shelf([
   { artist: "Danzig", album: "Danzig", released: "1988", spotify: "https://open.spotify.com/album/42qvuRV13qTc2LMVI9CqKv" },
   { artist: "Devin Townsend", album: "Ocean Machine: Biomech", released: "1997", spotify: "" },
   { artist: "Diamond Head", album: "Am I Evil", released: "1987", spotify: "" },
-  { artist: "Diamond Head", album: "Lightning to the Nations", released: "1980", spotify: "" },
+  { artist: "Diamond Head", album: "Lightning to the Nations", released: "1980", spotify: "", link: "https://drive.google.com/drive/folders/11KMnCNq72uVIDLgTI5DeNZBJRcTAGg_z?usp=drive_link", cover: "https://i.discogs.com/5qIbEa71uLybrdo1drkXOB6kx_8M_eKhHIybsaeH_CE/rs:fit/g:sm/q:90/h:592/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4ODc1/MjEtMTUyODkyMzI5/NS02MzM2LmpwZWc.jpeg" },
   { artist: "Dio", album: "Holy Diver", released: "1983", spotify: "https://open.spotify.com/album/2ivNJLSx8Rbvnsvcn01Yt3" },
   { artist: "Dokken", album: "Under Lock and Key", released: "1985", spotify: "" },
   { artist: "DragonForce", album: "Valley of the Damned", released: "2003", spotify: "" },
@@ -95,7 +95,7 @@ shelf([
   { artist: "Warrant", album: "Dirty Rotten Filthy Stinking Rich", released: "1989", spotify: "https://open.spotify.com/album/1HWrP6U3m3z23H5FxFsxYS" },
   { artist: "White Lion", album: "Pride", released: "1987", spotify: "" },
   { artist: "Winger", album: "Winger", released: "1988", spotify: "https://open.spotify.com/album/4aMtQDeDMAHBfh7cE87PWo" },
-  { artist: "Yngwie J. Malmsteen", album: "Rising Force", released: "1984", spotify: "" },
+  { artist: "Yngwie J. Malmsteen", album: "Rising Force", released: "1984", spotify: "", link: "https://drive.google.com/drive/folders/1QYyAWzc_uGXTcBnin2oc0X_ApN2UZpVH?usp=drive_link", cover: "https://images.genius.com/edb6f1681b3713e4326bcf05b45f6fb0.300x300x1.jpg" },
 
   { artist: "", album: "", released: "", spotify: "" },
 

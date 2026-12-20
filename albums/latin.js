@@ -32,7 +32,7 @@ shelf([
   { artist: "Bad Bunny", album: "X 100pre", released: "2018", spotify: "https://open.spotify.com/album/7CjJb2mikwAWA1V6kewFBF" },
   { artist: "Bad Bunny", album: "YHLQMDLG", released: "2020", spotify: "" },
   { artist: "Issa El Saieh", album: "Voodoo Drums In Hi-Fi", released: "1959", spotify: "" },
-  { artist: "Las Ardillitas De Lalo Guerrero", album: "Las Ardillitas Vol. VI", released: "1979", spotify: "" },
+  { artist: "Las Ardillitas De Lalo Guerrero", album: "Las Ardillitas Vol. VI", released: "1979", spotify: "", link: "https://drive.google.com/drive/folders/1KfPEcxwi4ujWlkawhJQU5a1RFf4w1gVn?usp=drive_link" },
   { artist: "Los Thuthanaka", album: "Los Thuthanaka", released: "2025", spotify: "" },
   { artist: "Lucrecia Dalt", album: "¡Ay!", released: "2022", spotify: "" },
   { artist: "M.I.A.", album: "Arular", released: "2005", spotify: "https://open.spotify.com/album/7CzEknt9gJwe0QC89ir1JX" },

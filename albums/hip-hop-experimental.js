@@ -44,7 +44,7 @@ shelf([
   { artist: "Death Grips", album: "The Powers That B", released: "2015", spotify: "https://open.spotify.com/album/5Y04ylQjDWsawOUJXzY4YO" },
   { artist: "Death Grips", album: "Year of the Snitch", released: "2018", spotify: "https://open.spotify.com/album/46eayJPxf1cBWWUqNa2MJJ" },
   { artist: "Dr. Octagon", album: "Dr. Octagonecologyst", released: "1996", spotify: "https://open.spotify.com/album/0GAqyZFjgaz6V5ozTS0dfW" },
-  { artist: "Dr. Steel", album: "Dr. Steel Read-A-Long", released: "2006", spotify: "" },
+  { artist: "Dr. Steel", album: "Dr. Steel Read-A-Long", released: "2006", spotify: "", link: "https://drive.google.com/drive/folders/120XXB9hBoaeWvPOxC5dmDKcj2Ud2H2TM?usp=drive_link", cover: "https://images.genius.com/19ccb4dcdaf4a1b262505f110de9ed02.400x401x1.jpg" },
   { artist: "Earl Sweatshirt", album: "Some Rap Songs", released: "2018", spotify: "https://open.spotify.com/album/66at85wgO2pu5CccvqUF6i" },
   { artist: "Gonjasufi", album: "A Sufi and a Killer", released: "2010", spotify: "https://open.spotify.com/album/3FfW96Pt3UxQlchDVhkaFi" },
   { artist: "Handsome Boy Modeling School", album: "So... How's Your Girl?", released: "1999", spotify: "https://open.spotify.com/album/11xrdpHkh2KUuxPGEfQZKG" },
@@ -69,7 +69,7 @@ shelf([
   { artist: "Quasimoto", album: "The Unseen", released: "2000", spotify: "https://open.spotify.com/album/03K0iYeTVKHyTf0kEBoloy" },
   { artist: "RJD2", album: "Deadringer", released: "2002", spotify: "https://open.spotify.com/album/1w4axtB9b76kdrTDhI5CBB" },
   { artist: "Shabazz Palaces", album: "Black Up", released: "2011", spotify: "https://open.spotify.com/album/7BivjtZDPMhWSyCPCt7rau" },
-  { artist: "Sideshow", album: "Tigray Funk", released: "2026", spotify: "" },
+  { artist: "Sideshow", album: "Tigray Funk", released: "2026", spotify: "", link: "https://drive.google.com/drive/folders/1f89PVNiJwYaRZUPfMEADmQ5Vb-Q17SJf?usp=drive_link" },
   { artist: "Tierra Whack", album: "Whack World", released: "2018", spotify: "https://open.spotify.com/album/6KIJuSluoZ4NYWAdOI0NRl" },
 
   { artist: "", album: "", released: "", spotify: "" },

@@ -27,7 +27,7 @@
 
 shelf([
 
-  { artist: "Aldous Harding", album: "Train on the Island", released: "2026", spotify: "" },
+  { artist: "Aldous Harding", album: "Train on the Island", released: "2026", spotify: "", link: "https://drive.google.com/drive/folders/1QOEQRXtvC0hMn7BQ2fGY6tN0OgKxHonw?usp=drive_link" },
   { artist: "Big Thief", album: "Dragon New Warm Mountain I Believe in You", released: "2022", spotify: "https://open.spotify.com/album/7Ln81p86r5cCsesd3KBWIY" },
   { artist: "Big Thief", album: "U.F.O.F.", released: "2019", spotify: "https://open.spotify.com/album/5X0bIKvPtSDo4NpXqgrB6p" },
   { artist: "Bill Callahan", album: "My Days of 58", released: "2026", spotify: "", link: "https://open.spotify.com/prerelease/0i7aVwCFTh9khJuv9uhj2Y" },
@@ -44,7 +44,7 @@ shelf([
   { artist: "Bob Dylan", album: "Time Out of Mind", released: "1997", spotify: "https://open.spotify.com/album/185DHT5SvszXRrezx3lOjt" },
   { artist: "Bonnie \"Prince\" Billy", album: "I See a Darkness", released: "1999", spotify: "https://open.spotify.com/album/4WxHlSD6QmOXiJRB3inkah" },
   { artist: "Cameron Winter", album: "Heavy Metal", released: "2024", spotify: "https://open.spotify.com/album/3L3tHhBI9SLSNKwwX1S9lK" },
-  { artist: "Cameron Winter", album: "Live at Carnegie Hall", released: "2026", spotify: "", type: "Live" },
+  { artist: "Cameron Winter", album: "Live at Carnegie Hall", released: "2026", spotify: "", link: "https://drive.google.com/drive/folders/1z1D2cHgcx1O5rl2Wm0I6iIY7qHMR-xGl?usp=drive_link", type: "Live" },
   { artist: "Carole King", album: "Tapestry", released: "1971", spotify: "https://open.spotify.com/album/3NY5E1IrUP5xkyq41NZ9YC" },
   { artist: "Cat Power", album: "Moon Pix", released: "1998", spotify: "https://open.spotify.com/album/1LwW2w67qF4yDbSO1bp2Js" },
   { artist: "Cat Power", album: "The Greatest", released: "2006", spotify: "https://open.spotify.com/album/1l1gFL41bdfI32LBdYlUqS" },
@@ -125,7 +125,7 @@ shelf([
   { artist: "Tracy Chapman", album: "Tracy Chapman", released: "1988", spotify: "https://open.spotify.com/album/6hmmX5UP4rIvOpGSaPerV8" },
   { artist: "Waxahatchee", album: "Saint Cloud", released: "2020", spotify: "https://open.spotify.com/album/04HMMwLmjkftjWy7xc6Bho" },
   { artist: "Waxahatchee", album: "Tigers Blood", released: "2024", spotify: "https://open.spotify.com/album/2n3HUMLmNl0Cm2atVwWSK6" },
-  { artist: "Wendy Eisenberg", album: "Wendy Eisenberg", released: "2026", spotify: "" },
+  { artist: "Wendy Eisenberg", album: "Wendy Eisenberg", released: "2026", spotify: "", link: "https://drive.google.com/drive/folders/1U8g75pzahdKUqz3j7A_rfE804_7tuCgI?usp=drive_link" },
 
   { artist: "", album: "", released: "", spotify: "" },
 
