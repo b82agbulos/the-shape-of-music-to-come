@@ -30,6 +30,7 @@ shelf([
   { artist: "Basehead", album: "Play with Toys", released: "1992", spotify: "" },
   { artist: "Billy Woods and Kenny Segal", album: "Maps", released: "2023", spotify: "https://open.spotify.com/album/3VoX4iyvy7et6Qt47e2XwS" },
   { artist: "Bladee", album: "Cold Visions", released: "2024", spotify: "https://open.spotify.com/album/5fjDXtY8tws1sbPFHw34pL" },
+  { artist: "By Storm", album: "My Ghosts Go Ghost", released: "2026", spotify: "", link: "https://drive.google.com/drive/folders/1tu79abdW-6LVmjwsyLCFDJ8E33aoFarH?usp=drive_link", cover: "https://images.genius.com/6624f6e9744c52f0f8bd32c736148c75.1000x1000x1.png" },
   { artist: "clipping.", album: "Midcity", released: "2013", spotify: "https://open.spotify.com/album/1lgZgmdWGUt8Ypk5qgaRQH" },
   { artist: "clipping.", album: "CLPPNG", released: "2014", spotify: "https://open.spotify.com/album/2o9Bpjzo1KrJI4cqoaoD6U" },
   { artist: "clipping.", album: "Visions of Bodies Being Burned", released: "2020", spotify: "https://open.spotify.com/album/0b1q9se93BEqBl3kiltn33" },

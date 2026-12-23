@@ -75,6 +75,7 @@ shelf([
   { artist: "Pink Floyd", album: "The Dark Side of the Moon", released: "1973", spotify: "https://open.spotify.com/album/4LH4d3cOWNNsVw41Gqt2kv" },
   { artist: "Pink Floyd", album: "The Piper at the Gates of Dawn", released: "1967", spotify: "https://open.spotify.com/album/2Se4ZylF9NkFGD92yv1aZC" },
   { artist: "Pink Floyd", album: "Wish You Were Here", released: "1975", spotify: "https://open.spotify.com/album/0bCAjiUamIFqKJsekOYuRw" },
+  { artist: "Piss", album: "You Made Me / Skin on Linen", released: "2026", spotify: "", link: "https://drive.google.com/drive/folders/1hktZf2nX5IMUsgHUp2qxNiI-oFO-Qn4M?usp=drive_link", cover: "https://images.genius.com/12d6a0627aed4c3e8569c9cfb48e4a1c.1000x1000x1.png" },
   { artist: "Pussy Galore", album: "Groovy Hate Fuck", released: "1986", spotify: "", link: "https://drive.google.com/drive/folders/1cZ7unVmAUSKhN_6G-YWGqNZvbI6QddBD?usp=drive_link" },
   { artist: "Richard Dawson and Circle", album: "Henki", released: "2021", spotify: "https://open.spotify.com/album/6X4ALVBUeQnMHR5tsK8ymx" },
   { artist: "Robert Wyatt", album: "Comicopera", released: "2007", spotify: "https://open.spotify.com/album/00VCgwkyozBU82WUpgWxHF" },

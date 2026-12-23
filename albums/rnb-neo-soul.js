@@ -38,6 +38,7 @@ shelf([
   { artist: "Erykah Badu", album: "Mama's Gun", released: "2000", spotify: "https://open.spotify.com/album/3cADvHRdKniF9ELCn1zbGH" },
   { artist: "Gnarls Barkley", album: "St. Elsewhere", released: "2006", spotify: "https://open.spotify.com/album/5I0Wf7lRLZArM1K2uQ1AEA" },
   { artist: "India Arie", album: "Acoustic Soul", released: "2001", spotify: "https://open.spotify.com/album/6ApdnTHD5zXzmZqxf0TA9Z" },
+  { artist: "Jill Scott", album: "To Whom This May Concern", released: "2026", spotify: "", link: "https://drive.google.com/drive/folders/1lQNs8h_BvOgaQtstLiALHWrqmg-3BoWi?usp=drive_link", cover: "https://images.genius.com/f261e986f3797281eb8cbadbcef97d0a.1000x1000x1.png" },
   { artist: "Jill Scott", album: "Who Is Jill Scott?: Words and Sounds Vol. 1", released: "2000", spotify: "https://open.spotify.com/album/620y2xi6SkUb6IZlnnWxuG" },
   { artist: "Lauryn Hill", album: "The Miseducation of Lauryn Hill", released: "1998", spotify: "https://open.spotify.com/album/1BZoqf8Zje5nGdwZhOjAtD" },
   { artist: "Macy Gray", album: "The Id", released: "2001", spotify: "" },

@@ -29,6 +29,7 @@ shelf([
 
   { artist: "ABC", album: "The Lexicon of Love", released: "1982", spotify: "https://open.spotify.com/album/1vkql5n4Vb9j5XG3yxOU66" },
   { artist: "Adele", album: "21", released: "2011", spotify: "https://open.spotify.com/album/0Lg1uZvI312TPqxNWShFXL" },
+  { artist: "Alex Cameron", album: "Late to Set", released: "2026", spotify: "", link: "https://drive.google.com/drive/folders/1EmdIeTqmdUAXlVOuN4Xw267t4kr5wln9?usp=drive_link", cover: "https://images.genius.com/8422e4b8b3ad86be06a2c710a12e293e.1000x1000x1.png" },
   { artist: "Alex Cameron", album: "Miami Memory", released: "2019", spotify: "" },
   { artist: "Alice Longyu Gao", album: "Let's Hope Heteros Fail, Learn, and Retire", released: "2023", spotify: "", link: "https://drive.google.com/drive/folders/1TkX8qXU_GuiZBI7tfMXKy-d5NDsTY7ev?usp=drive_link", cover: "https://images.genius.com/9fcb5a00edd58ea8497e4bc243fdfd7c.1000x1000x1.png" },
   { artist: "Amaarae", album: "Black Star", released: "2025", spotify: "" },
@@ -109,6 +110,7 @@ shelf([
   { artist: "Nirosta Steel", album: "My Skyscraper", released: "2026", spotify: "", link: "https://drive.google.com/drive/folders/1xllxcpWJrOfKj7HbxKiAH5ycbXMHT6MY?usp=drive_link" },
   { artist: "of Montreal", album: "Hissing Fauna, Are You the Destroyer?", released: "2007", spotify: "" },
   { artist: "Oklou", album: "Choke Enough", released: "2025", spotify: "" },
+  { artist: "Olivia Rodrigo", album: "You Seem Pretty Sad for a Girl So in Love", released: "2026", spotify: "", link: "https://drive.google.com/drive/folders/1smp_AQR2OyNMNelMOJrw3QpRpOzk8ACG?usp=drive_link", cover: "https://images.genius.com/5daebf09ec9470af00d7d708836a59e7.1000x1000x1.png" },
   { artist: "Panda Bear", album: "Person Pitch", released: "2007", spotify: "" },
   { artist: "Panda Bear", album: "Sinister Grift", released: "2025", spotify: "" },
   { artist: "Perfume Genius", album: "No Shape", released: "2017", spotify: "" },
